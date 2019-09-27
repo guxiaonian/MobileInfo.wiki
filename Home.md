@@ -35,5 +35,5 @@
 
 > 获取手机音量信息
 
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio)
  
