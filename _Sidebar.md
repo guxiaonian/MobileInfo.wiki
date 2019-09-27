@@ -12,7 +12,7 @@
 
 ## App安装列表获取
 
-> 获取本机所有安装的APP的相关信息
+> 获取所有APP的相关信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
 
@@ -24,7 +24,7 @@
 
 ## 版本数据获取
 
-> 获取手机内部版本信息
+> 获取手机硬件版本信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Band)
 
@@ -36,7 +36,7 @@
 
 ## CPU实时数据获取
 
-> 获取CPU在一段时间内的各项占有率
+> 获取CPU的实时占有率
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/CpuInternals)
 
