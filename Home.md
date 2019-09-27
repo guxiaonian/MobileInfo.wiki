@@ -24,4 +24,10 @@
 > 获取本APP的相关信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Package)
+
+## App安装列表获取
+
+> 获取本机所有安装的APP的相关信息
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
  
