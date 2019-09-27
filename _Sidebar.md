@@ -5,19 +5,19 @@
 * [Getting Started](./Package)
 
 ## 应用安装列表获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
+* [Getting Started](./AppList)
 
 ## 音量数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio)
+* [Getting Started](./Audio)
 
 ## 版本数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Band)
+* [Getting Started](./Band)
 
 ## 电池数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Battery)
+* [Getting Started](./Battery)
 
 ## CPU实时数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/CpuInternals)
+* [Getting Started](./CpuInternals)
 
 ## 蓝牙数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Bluetooth)
+* [Getting Started](./Bluetooth)
