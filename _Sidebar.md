@@ -18,3 +18,6 @@
 
 ## CPU实时数据获取
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/CpuInternals)
+
+## 蓝牙数据获取
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Bluetooth)
