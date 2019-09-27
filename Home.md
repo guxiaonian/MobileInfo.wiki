@@ -54,4 +54,10 @@
 > 获取CPU在一段时间内的各项占有率
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/CpuInternals)
+
+## 蓝牙数据获取
+
+> 获取手机蓝牙信息
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Bluetooth)
  
