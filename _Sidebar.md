@@ -21,3 +21,6 @@
 
 ## 蓝牙数据获取
 * [Getting Started](./Bluetooth)
+
+## 系统Build数据获取
+* [Getting Started](./Build)
