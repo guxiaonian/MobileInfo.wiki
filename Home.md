@@ -36,4 +36,10 @@
 > 获取手机音量信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio)
+
+## 版本数据获取
+
+> 获取手机内部版本相关
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Band)
  
