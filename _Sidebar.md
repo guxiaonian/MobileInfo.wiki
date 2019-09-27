@@ -8,4 +8,4 @@
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
 
 ## 音量数据获取
-* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio)
