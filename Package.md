@@ -19,7 +19,6 @@
     "appVersionName":"1.0",
     "targetSdkVersion":"27",
     "minSdkVersion":"14"
-
 }
 ```
 
