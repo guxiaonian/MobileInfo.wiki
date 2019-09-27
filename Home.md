@@ -39,7 +39,13 @@
 
 ## 版本数据获取
 
-> 获取手机内部版本相关
+> 获取手机内部版本信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Band)
+
+## 电池数据获取
+
+> 获取手机电池信息
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Battery)
  
