@@ -30,4 +30,10 @@
 > 获取本机所有安装的APP的相关信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
+
+## 音量数据获取
+
+> 获取手机音量信息
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Audio
  
