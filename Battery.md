@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-BatteryHelper.mobGetBattery(getApplicationContext())
+BatteryHelper.mobGetBattery(context)
 ```
 
 ## 数据格式
