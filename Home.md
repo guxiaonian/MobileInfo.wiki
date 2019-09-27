@@ -19,9 +19,9 @@
 </div>
 <br>
 
-# 依赖
+## App信息获取
 
-```gradle
-implementation 'fairy.easy:mobilehardware:{latest-version}'
+> 获取本APP的相关信息
 
-```
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Package)
+ 
