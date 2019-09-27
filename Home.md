@@ -48,4 +48,10 @@
 > 获取手机电池信息
 
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Battery)
+
+## CPU实时数据获取
+
+> 获取CPU在一段时间内的各项占有率
+
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/CpuInternals)
  
