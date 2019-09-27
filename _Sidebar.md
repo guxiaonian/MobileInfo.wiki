@@ -12,3 +12,6 @@
 
 ## 版本数据获取
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Band)
+
+## 电池数据获取
+* [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Battery)
