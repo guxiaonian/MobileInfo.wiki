@@ -1,10 +1,10 @@
 ## 首页
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki)
 
-## App信息获取
+## 应用信息获取
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/Package)
 
-## App安装列表获取
+## 应用安装列表获取
 * [Getting Started](https://github.com/guxiaonian/MobileInfo/wiki/AppList)
 
 ## 音量数据获取
