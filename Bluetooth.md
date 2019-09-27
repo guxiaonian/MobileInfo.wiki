@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-BluetoothHelper.mobGetMobBluetooth(getApplicationContext())
+BluetoothHelper.mobGetMobBluetooth(context)
 ```
 
 ## 数据格式
