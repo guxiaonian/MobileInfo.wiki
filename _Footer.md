@@ -1,1 +1,1 @@
-[APP信息获取](https://github.com/guxiaonian/MobileInfo/wiki/Package)
+请自觉遵循《信息安全技术移动互联网应用(App)收集个人信息基本规范(草案)》
