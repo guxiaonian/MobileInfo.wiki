@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-NetWorkHelper.mobGetMobNetWork(getApplicationContext())
+NetWorkHelper.mobGetMobNetWork(context)
 ```
 
 ## 数据格式
