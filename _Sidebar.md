@@ -34,11 +34,14 @@
 ## 调试数据获取
 * [Getting Started](./Debug)
 
-## host数据获取
+## Host数据获取
 * [Getting Started](./Host)
 
 ## 模拟器数据获取
 * [Getting Started](./Emulator)
 
-## hook数据获取
+## Hook数据获取
 * [Getting Started](./Hook)
+
+## 本地数据获取
+* [Getting Started](./Local)
