@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-MemoryHelper.getMemoryInfo(getApplicationContext())
+MemoryHelper.getMemoryInfo(context)
 ```
 
 ## 数据格式
