@@ -1,4 +1,4 @@
-# [Cpu实时数据获取](https://github.com/guxiaonian/MobileInfo/tree/master/mobilehardware/src/main/java/com/mobile/mobilehardware/block)
+# [CPU实时数据获取](https://github.com/guxiaonian/MobileInfo/tree/master/mobilehardware/src/main/java/com/mobile/mobilehardware/block)
 
 ## 代码示例
 
