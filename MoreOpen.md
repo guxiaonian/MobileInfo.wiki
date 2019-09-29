@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-MoreOpenHelper.checkVirtual(getApplicationContext())
+MoreOpenHelper.checkVirtual(context)
 ```
 
 ## 数据格式
