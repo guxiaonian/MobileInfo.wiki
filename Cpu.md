@@ -21,13 +21,15 @@ CpuHelper.mobGetCpuInfo()
 }
 ```
 
-数据键|数据类型|数据解释
----|-----|---
-cpuName |String|CPU名字
-cpuFreq |String|CPU频率
-cpuMaxFreq |String|CPU最大频率
-cpuMinFreq |String|CPU最小频率
-cpuHardware |String|CPU硬件名
-cpuCores |String|CPU核数
-cpuTemp |String|CPU温度
-cpuAbi |String|CPU架构
+### 具体信息
+
+数据键|数据类型|数据解释|版本适配|预期值|
+---|-----|---|----|------|
+cpuName |String|CPU名字|>=1|:smile:|
+cpuFreq |String|CPU频率|>=1|:smile:|
+cpuMaxFreq |String|CPU最大频率|>=1|:smile:|
+cpuMinFreq |String|CPU最小频率|>=1|:smile:|
+cpuHardware |String|CPU硬件名|>=1|:smile:|
+cpuCores |String|CPU核数|>=1|:smile:|
+cpuTemp |String|CPU温度|>=1|:smile:|
+cpuAbi |String|CPU架构|>=1|:smile:|
