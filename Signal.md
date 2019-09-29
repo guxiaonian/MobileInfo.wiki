@@ -1,9 +1,9 @@
-#[信号数据获取](https://github.com/guxiaonian/MobileInfo/tree/master/mobilehardware/src/main/java/com/mobile/mobilehardware/signal)
+# [信号数据获取](https://github.com/guxiaonian/MobileInfo/tree/master/mobilehardware/src/main/java/com/mobile/mobilehardware/signal)
 
 ## 代码示例
 
 ```java
-SignalHelper.mobGetNetRssi(getApplicationContext())
+SignalHelper.mobGetNetRssi(context)
 ```
 
 ## 数据格式
