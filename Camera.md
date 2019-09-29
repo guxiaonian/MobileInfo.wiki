@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-CameraHelper.getCameraInfo(getApplicationContext())
+CameraHelper.getCameraInfo(context)
 ```
 
 ## 数据格式
