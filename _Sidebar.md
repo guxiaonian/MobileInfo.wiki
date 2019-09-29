@@ -1,20 +1,15 @@
-## 首页
+# 首页
 * [Getting Started](./home)
 
-## 应用信息获取
-* [Getting Started](./Package)
+## [应用信息获取](./Package)
 
-## 应用安装列表获取
-* [Getting Started](./AppList)
+## [应用安装列表获取](./AppList)
 
-## 音量数据获取
-* [Getting Started](./Audio)
+## [音量数据获取](./Audio)
 
-## 版本数据获取
-* [Getting Started](./Band)
+## [版本数据获取](./Band)
 
-## 电池数据获取
-* [Getting Started](./Battery)
+## [电池数据获取
 
 ## [CPU实时数据获取](./CpuInternals)
 
