@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-SimCardHelper.mobileSimInfo(getApplicationContext())
+SimCardHelper.mobileSimInfo(context)
 ```
 
 ## 数据格式
