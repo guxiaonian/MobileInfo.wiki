@@ -1,9 +1,9 @@
 # [Root数据获取](https://github.com/guxiaonian/MobileInfo/tree/master/mobilehardware/src/main/java/com/mobile/mobilehardware/root)
 
-##代码示例
+## 代码示例
 
 ```java
-RootHelper.mobileRoot(getApplicationContext())
+RootHelper.mobileRoot(context)
 ```
 
 ## 数据格式
