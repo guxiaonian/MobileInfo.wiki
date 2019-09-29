@@ -31,5 +31,5 @@ cpuMaxFreq |String|CPU最大频率|>=1|:smile:|
 cpuMinFreq |String|CPU最小频率|>=1|:smile:|
 cpuHardware |String|CPU硬件名|>=1|:smile:|
 cpuCores |String|CPU核数|>=1|:smile:|
-cpuTemp |String|CPU温度|>=1|:smile:|
+cpuTemp |String|CPU温度|<29|:sob:|
 cpuAbi |String|CPU架构|>=1|:smile:|
