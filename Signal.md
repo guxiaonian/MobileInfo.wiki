@@ -46,4 +46,4 @@ level |String|信号等级|>=1|:smile:|
 supplicantState |String|连接状态|>=1|:smile:|
 proxy |String|是否开启代理|>=1|:smile:|
 proxyAddress |String|代理地址|>=1|:smile:|
-proxyPort |String|代理端口号
+proxyPort |String|代理端口号|>=1|:smile:|
