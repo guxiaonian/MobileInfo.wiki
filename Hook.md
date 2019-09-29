@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-HookHelper.isXposedHook(getApplicationContext())
+HookHelper.isXposedHook(context)
 ```
 
 ## 数据格式
