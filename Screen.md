@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-ScreenHelper.mobGetMobScreen(getApplicationContext())
+ScreenHelper.mobGetMobScreen(context)
 ```
 
 ## 数据格式
