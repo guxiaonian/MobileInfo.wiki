@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-DebugHelper.getDebuggingData(getApplicationContext())
+DebugHelper.getDebuggingData(context)
 ```
 
 ## 数据格式
