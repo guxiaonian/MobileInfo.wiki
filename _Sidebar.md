@@ -16,32 +16,24 @@
 ## 电池数据获取
 * [Getting Started](./Battery)
 
-## CPU实时数据获取
-* [Getting Started](./CpuInternals)
+## [CPU实时数据获取](./CpuInternals)
 
-## 蓝牙数据获取
-* [Getting Started](./Bluetooth)
+## [蓝牙数据获取](./Bluetooth)
 
-## 系统Build数据获取
-* [Getting Started](./Build)
+## [系统Build数据获取](./Build)
 
-## 摄像头数据获取
-* [Getting Started](./Camera)
+## [摄像头数据获取](./Camera)
 
-## CPU数据获取
-* [Getting Started](./Cpu)
+## [CPU数据获取](./Cpu)
 
-## 调试数据获取
-* [Getting Started](./Debug)
+## [调试数据获取](./Debug)
 
-## Host数据获取
-* [Getting Started](./Host)
+## [Host数据获取](./Host)
 
-## 模拟器数据获取
-* [Getting Started](./Emulator)
+## [模拟器数据获取](./Emulator)
 
-## Hook数据获取
-* [Getting Started](./Hook)
+## [Hook数据获取](./Hook)
 
-## 本地数据获取
-* [Getting Started](./Local)
+## [本地数据获取](./Local)
+
+## [内存数据获取](./Memory)
