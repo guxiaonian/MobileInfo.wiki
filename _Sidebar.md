@@ -27,3 +27,6 @@
 
 ## 摄像头数据获取
 * [Getting Started](./Camera)
+
+## CPU数据获取
+* [Getting Started](./Cpu)
