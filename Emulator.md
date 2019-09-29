@@ -3,7 +3,7 @@
 ## 代码示例
 
 ```java
-EmulatorHelper.mobCheckEmulator(getApplicationContext())
+EmulatorHelper.mobCheckEmulator(context)
 ```
 
 ## 数据格式
