@@ -42,3 +42,5 @@
 ## [屏幕数据获取](./Screen)
 
 ## [SDCard数据获取](./SDCard)
+
+## [设置数据获取](./Settings)
