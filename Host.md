@@ -10,7 +10,7 @@ DnsHelper.mobDNS("www.baidu.com")
 
 ### 数据信息
 
-```json
+```java
 [103.235.46.39]
 ```
 
