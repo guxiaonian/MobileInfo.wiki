@@ -30,3 +30,6 @@
 
 ## CPU数据获取
 * [Getting Started](./Cpu)
+
+## 调试数据获取
+* [Getting Started](./Debug)
