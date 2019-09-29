@@ -1,5 +1,5 @@
 # 首页
-* [Getting Started](./home)
+* [Getting Started](./Home)
 
 ## [应用信息获取](./Package)
 
