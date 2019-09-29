@@ -36,3 +36,6 @@
 
 ## host数据获取
 * [Getting Started](./Host)
+
+## 模拟器数据获取
+* [Getting Started](./Emulator)
