@@ -12,10 +12,6 @@
 [![GitHub stars](https://img.shields.io/github/stars/guxiaonian/MobileInfo.svg)](https://github.com/guxiaonian/MobileInfo/stargazers)
 [![GitHub license](https://img.shields.io/github/license/guxiaonian/MobileInfo.svg)](http://www.apache.org/licenses/LICENSE-2.0)
 
-## APP体验
-
-![](./img/download.png)
-
 </div>
 <br>
  
