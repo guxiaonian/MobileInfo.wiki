@@ -168,7 +168,7 @@ public class MiIdHelper implements IIdentifierListener {
 
 # Demo获取
 
-[Demo](http://www.msa-alliance.cn/col.jsp?id=120)
+[Demo](https://github.com/guxiaonian/MobileInfo)
 
 
 
