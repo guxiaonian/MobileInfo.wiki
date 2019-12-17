@@ -1,6 +1,8 @@
 # 首页
 * [Getting Started](./Home)
 
+## [OAID信息获取](./Oaid)
+
 ## [应用信息获取](./Package)
 
 ## [应用安装列表获取](./AppList)
